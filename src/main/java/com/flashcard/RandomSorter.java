@@ -1,0 +1,18 @@
+package com.flashcard;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/**
+ * RandomSorter ni carduudaa sanamsargui zohitsuulj butsaana
+ */
+public class RandomSorter implements CardOrganizer {
+
+    @Override
+    public List<Card> organize(List<Card> cards) {
+        List<Card> shuffled = new ArrayList<>(cards);
+        Collections.shuffle(shuffled);
+        return shuffled;
+    }
+}

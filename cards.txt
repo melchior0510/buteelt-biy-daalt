@@ -1,0 +1,8 @@
+# Format: Question | Answer
+# Lines starting with # are comments
+
+What is the capital of Mongolia | Ulaanbaatar
+2 + 2 = ? | 4
+What kind of language is Java | programming language
+What is Maven | build tool
+What is GitHub | platform
